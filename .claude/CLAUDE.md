@@ -117,6 +117,9 @@ before editing. Route it like this:
   global.
 - Skip anything the code or git history already shows.
 
+After a session with repeated corrections or retries, offer `/retro` in one
+line.
+
 ## Docs
 Only where a repo already has a `CLAUDE.md` or `docs/` system: keep it current
 as part of finishing a change that affects it. Don't create new docs files or

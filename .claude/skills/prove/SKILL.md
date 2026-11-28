@@ -37,6 +37,9 @@ the ticket: a small fix gets a short pass, a new feature gets all of it.
    - Check at least mobile (~375px), tablet (~768px), and desktop (~1280px).
    - Watch for overflow, clipped text, overlapping elements, broken nav, console
      errors, and failed network calls.
+   - Accessibility basics: the flow works by keyboard alone, focus is visible,
+     inputs and icon buttons have labels, images have alt text, text contrast
+     is readable.
    - Screenshot each size at the key states. Save to the scratchpad, and give me
      the full absolute paths.
 

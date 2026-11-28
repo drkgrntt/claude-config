@@ -14,7 +14,8 @@ path under `$HOME`.
   `~/.claude/output-styles` and pick one in `/config`.
 - `.claude/hooks/check-staged-secrets.sh` - blocks `git commit` when staged
   files look like secrets. Link it to `~/.claude/hooks/` and add the
-  `PreToolUse` entry from `settings.json`.
+  `PreToolUse` entry from `settings.json`. Test it with
+  `bash .claude/hooks/check-staged-secrets.test.sh`.
 
 Project-specific facts belong in each repo's own `CLAUDE.md`, not here.
 

@@ -33,6 +33,12 @@ The agent remembers nothing, so write all of it:
 
 If the spec can't be written without back-and-forth, don't delegate it.
 
+## Handoffs between stages
+A spec or acceptance criteria that lives only in chat gets lost or retold.
+- Before handing it to another agent, save it to a file in the scratchpad.
+- Give `reviewer`, `security`, and build agents its full path, not a summary.
+- Update the file when a decision changes.
+
 ## After it returns
 - Review the diff against the spec.
 - Resolve overlaps between pieces.
