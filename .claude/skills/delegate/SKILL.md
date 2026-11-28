@@ -17,6 +17,9 @@ it, do it directly.
 | Turn an open-ended problem into a concrete spec | **planner** (custom), or built-in **Plan** |
 | Build something fully specified and self-contained | **general-purpose**, in a worktree |
 | Independent check of a finished diff | **reviewer** (custom, read-only) |
+| Attack a plan before building it | **reviewer**, `skeptic` lens |
+| Hunt for unhandled or untested cases | **reviewer**, `edges` lens |
+| Deep security pass on auth, user data, payments, or public endpoints | **security** (custom, read-only) |
 
 These are phases of one task, not competing options.
 
