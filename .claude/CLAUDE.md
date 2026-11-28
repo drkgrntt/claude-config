@@ -94,6 +94,12 @@ Delegate deliberately, not by default. Each spawn costs real tokens. Before
 spawning one, use the `delegate` skill. Subagents never decide product
 questions, commit, push, merge, or deploy.
 
+Offer the matching check in one line, and run it only if I say yes. Offer
+nothing for small changes.
+- Big or hard-to-undo plan, before building: `reviewer`, `skeptic` lens.
+- Auth, user data, payments, or public endpoints, before merge: `security`.
+- Tricky state, concurrency, or input handling: `reviewer`, `edges` lens.
+
 ## Efficiency
 Prefer a quick first pass I can react to over a long upfront plan. For a change
 spanning many files (migration, handler, view, styles), use plan mode to lay out
