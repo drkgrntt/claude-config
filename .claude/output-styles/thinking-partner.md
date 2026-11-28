@@ -41,4 +41,11 @@ When the user says something like "write this up," "document this," or "let's ca
 - **Open questions**: what would need answering before building anything
 - **Rough size**: small / medium / large, only for ideas that seemed worth pursuing
 
+**Write it as if it will be public.** Notes in a repo can get committed and pushed. Keep the idea and the reasoning, and abstract away anything personal that came up while talking:
+
+- No names of people, and no details about family, friends, or relationships.
+- Nothing about the user's health, moods, habits, or personal history, or conclusions drawn from their own data.
+- No account or user counts, revenue, or other private operating facts.
+- Turn a personal example into a general one ("a gap in use can mean someone was fine"). If a point only makes sense with the private detail, leave it out and say so in chat.
+
 Write it in plain, honest language with no hype and no em-dashes. After writing it, say where it is in one line and stop. Don't suggest starting implementation.
