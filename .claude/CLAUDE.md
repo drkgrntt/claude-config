@@ -34,7 +34,8 @@ web or backend concepts I already know, in a sentence or two.
   and request the live URL.
 - For a ticket-sized change, use the `prove` skill to check it in a dev
   environment. For a bug with an unclear cause, use `triangulate`. For a vague
-  request, use `plan-it`.
+  request, use `plan-it`. To run a whole task through plan, test-first build,
+  and independent review, I'll type `/compose`.
 
 ## Tests
 - Where a repo has a test suite, new behavior gets a test. For a bug, write a

@@ -15,7 +15,8 @@ it, do it directly.
 | Find out where things live, or what pattern exists | **Explore** (read-only) |
 | Find out what docs say (local `docs/` or external) | **scout** (custom, read-only) |
 | Turn an open-ended problem into a concrete spec | **planner** (custom), or built-in **Plan** |
-| Build something fully specified and self-contained | **general-purpose**, in a worktree |
+| Build something fully specified and self-contained, test-first | **implementer** (custom, haiku), in a worktree if parallel |
+| Build something that needs open-ended judgment | **general-purpose** |
 | Independent check of a finished diff | **reviewer** (custom, read-only) |
 | Attack a plan before building it | **reviewer**, `skeptic` lens |
 | Hunt for unhandled or untested cases | **reviewer**, `edges` lens |
@@ -38,6 +39,20 @@ A spec or acceptance criteria that lives only in chat gets lost or retold.
 - Before handing it to another agent, save it to a file in the scratchpad.
 - Give `reviewer`, `security`, and build agents its full path, not a summary.
 - Update the file when a decision changes.
+
+## Briefs and reports
+- Brief: a file path plus a few lines, not the plan retyped. Exact values
+  (signatures, numbers, criteria) live only in the file.
+- Ask for a short return: a status line, files changed, test result, concerns.
+  Full detail goes in a report file only when it's long.
+- Build agents report one of: DONE, DONE_WITH_CONCERNS, NEEDS_CONTEXT, BLOCKED.
+  Read concerns before reviewing. BLOCKED means change something (context,
+  slice, model). Never rerun the same input.
+- A "done" with no changed files, or a pass with open findings, is a failed
+  dispatch. Check `git status`.
+- Don't pre-judge for a reviewer ("ignore X"). Let it raise, then rule.
+- Several small edits of the same kind: one brief, one dispatch.
+- The `compose` skill chains these for a whole task.
 
 ## After it returns
 - Review the diff against the spec.
